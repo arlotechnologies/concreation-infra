@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page Not Found — Concreation Infra</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1d2f57">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<style>
+  :root{--bg:#1d2f57;--lav:#b9acd8;--text:#fff;--muted:rgba(255,255,255,.78)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    min-height:100svh;
+    display:grid;
+    place-items:center;
+    padding:2rem;
+    background:radial-gradient(circle at 50% 20%,#2d487f 0%,#1d2f57 58%,#13203d 100%);
+    color:var(--text);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    text-align:center;
+  }
+  main{max-width:34rem}
+  .code{
+    font-size:.8125rem;
+    letter-spacing:.34em;
+    text-transform:uppercase;
+    color:var(--lav);
+    font-weight:600;
+  }
+  h1{
+    font-family:Georgia,"Times New Roman",serif;
+    font-weight:400;
+    font-size:clamp(2.25rem,6vw,3.75rem);
+    line-height:1.05;
+    margin:.65rem 0 1rem;
+  }
+  p{
+    color:var(--muted);
+    line-height:1.6;
+    font-size:1rem;
+    margin-bottom:2rem;
+  }
+  .actions{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap}
+  a{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:48px;
+    padding:0 1.75rem;
+    font-size:.75rem;
+    letter-spacing:.22em;
+    font-weight:600;
+    text-transform:uppercase;
+    text-decoration:none;
+    transition:transform .2s ease,opacity .2s ease,background-color .2s ease;
+  }
+  .solid{background:var(--lav);color:#1f2f5c}
+  .ghost{border:1.5px solid rgba(255,255,255,.8);color:#fff}
+  a:hover{transform:translateY(-1px);opacity:.92}
+  a:focus-visible{outline:2px solid #fff;outline-offset:4px}
+</style>
+</head>
+<body>
+  <main>
+    <p class="code">Altitude Error · 404</p>
+    <h1>Above the treeline.</h1>
+    <p>The page you are looking for does not exist or has moved. Return to the valley to begin the tower tour.</p>
+    <div class="actions">
+      <a class="solid" href="/">Return to tour</a>
+      <a class="ghost" href="/#rooftop">Visit rooftop</a>
+    </div>
+  </main>
+</body>
+</html>

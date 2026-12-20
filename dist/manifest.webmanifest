@@ -1,0 +1,17 @@
+{
+  "name": "Concreation Infra",
+  "short_name": "Concreation",
+  "description": "Ride from the valley to the summit in a cinematic tour of an alpine residence tower.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1d2f57",
+  "theme_color": "#1d2f57",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
